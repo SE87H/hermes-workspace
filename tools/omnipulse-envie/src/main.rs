@@ -252,9 +252,19 @@ fn sensitive(files: &[String]) -> Vec<String> {
             if PUBLIC_SENSITIVE_NAME_EXCEPTIONS.contains(&name) {
                 return false;
             }
+            let source_code = Path::new(name)
+                .extension()
+                .and_then(|value| value.to_str())
+                .is_some_and(|extension| {
+                    matches!(
+                        extension,
+                        "c" | "cc" | "cpp" | "go" | "java" | "js" | "jsx" | "py"
+                            | "rb" | "rs" | "sh" | "ts" | "tsx"
+                    )
+                });
             lower.contains(".env")
                 || lower.contains("auth.json")
-                || lower.contains("token")
+                || (lower.contains("token") && !source_code)
                 || lower.contains("secret")
                 || FORBIDDEN_ROOT_MARKERS
                     .iter()
@@ -795,8 +805,10 @@ mod tests {
     }
 
     #[test]
-    fn public_token_sentinel_is_not_secret_but_private_root_is() {
+    fn public_token_source_is_not_secret_but_token_material_and_private_root_are() {
         assert!(sensitive(&["scripts/aeon_token_sentinel.py".to_string()]).is_empty());
+        assert!(sensitive(&["CODE/deterministic_token.py".to_string()]).is_empty());
+        assert_eq!(sensitive(&["secrets/service-token.txt".to_string()]).len(), 1);
         assert_eq!(
             sensitive(&["Documents/PRIVATE_7EMPLE_SE7h/note.md".to_string()]).len(),
             1
