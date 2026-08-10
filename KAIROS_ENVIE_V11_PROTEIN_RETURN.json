@@ -1,0 +1,182 @@
+{
+  "source_head": "c1e6ed979dcb8dddf79c5b163150c6c23c4dce0c",
+  "repair_head": "caaeb5997ed71817d6a9edd1ce7164a17cbe438f",
+  "files_changed": [
+    "HERMES.md",
+    "tools/omnipulse-envie/Cargo.lock",
+    "tools/omnipulse-envie/Cargo.toml",
+    "tools/omnipulse-envie/README.md",
+    "tools/omnipulse-envie/src/main.rs",
+    "tools/omnipulse-kairos/Cargo.lock",
+    "tools/omnipulse-kairos/Cargo.toml",
+    "tools/omnipulse-kairos/README.md",
+    "tools/omnipulse-kairos/src/main.rs"
+  ],
+  "tests": {
+    "kairos_typed_unit": {
+      "status": "PASS",
+      "result": "7 passed; 0 failed",
+      "covers": [
+        "lexical payload cannot create routing truth",
+        "no_event retains current state",
+        "insufficient evidence returns UNKNOWN",
+        "contradictory evidence returns BLOCK and preserves alternatives",
+        "illegal high score is rejected before Argmax_ID",
+        "self-declared legality without matching evidence is rejected",
+        "provider and carrier are absent from semantic input"
+      ]
+    },
+    "kairos_typed_cli": {
+      "status": "PASS",
+      "result": "typed route selected ico-route; illegal-high rejected; no_event retained dodeca; contradiction exited 3 with protected ico/sanctuary"
+    },
+    "envie_operation_bound_unit": {
+      "status": "PASS",
+      "result": "13 passed; 0 failed",
+      "covers": [
+        "A-to-B operation reuse",
+        "stale HEAD",
+        "changed branch",
+        "changed file set",
+        "stale staged diff",
+        "expired permit",
+        "replayed nonce",
+        "changed operation kind",
+        "typed JSON forgery",
+        "permit-to-ledger digest mutation",
+        "carrier independence"
+      ]
+    },
+    "envie_attack_probes": {
+      "status": "PASS",
+      "result": "replay, A-to-B, file-set mutation, wrong kind and duplicate operation_id each exited 3; exact permits consumed once"
+    },
+    "envie_carrier_independence": {
+      "status": "PASS",
+      "result": "preflight and authorization succeeded with PATH=/usr/bin:/bin and no Hermes, Graphify or GitNexus executable"
+    },
+    "live_carrier_incarnation": {
+      "status": "PASS",
+      "result": "release-identical V11 binaries installed in /home/se7h/.local/bin; typed route and no_event smokes passed; exact ENVIE permit consumed once and replay exited 3"
+    },
+    "upstream_clean_port": {
+      "status": "PASS",
+      "result": "V11 applied directly onto origin/main; ENVIE 13/13, Kairos 7/7, fmt and strict Clippy passed without old-lineage dependencies"
+    },
+    "rust_quality": {
+      "status": "PASS",
+      "result": "cargo fmt --check; cargo clippy --all-targets -- -D warnings for Kairos and ENVIE"
+    },
+    "adaptive_valve_regression": {
+      "status": "PASS",
+      "result": "19/19 checks in isolated handoff replay"
+    },
+    "sigma_protein_return_invariants": {
+      "status": "PASS",
+      "result": [
+        "sigma_permutations_and_orbits: 1 passed",
+        "sealed_envelope_passes: 1 passed",
+        "action_090_is_preseal_humility_not_green_seal: 1 passed"
+      ]
+    },
+    "diff_integrity": {
+      "status": "PASS",
+      "result": "git diff --check and staged diff check passed"
+    }
+  },
+  "invariants_preserved": [
+    "No evidence -> no claim",
+    "No preflight -> no write",
+    "No evidence -> no score lift",
+    "SigmaGateFirst precedes Distinction and LiminalKairos",
+    "no_event retains state",
+    "contradiction blocks without eliminating protected alternatives",
+    "AdaptiveValve remains event-only and has no semantic selection authority",
+    "Argmax_ID never receives illegal candidates",
+    "ProteinReturn closure does not convert preseal humility into a green seal",
+    "the dirty feat/omnipulse-kairos-v10 frontier remains untouched"
+  ],
+  "assumptions_burned": [
+    "Kairos as master or semantic root",
+    "lexical substring classification as routing truth",
+    "default Rhombic routing when no event exists",
+    "reusable latest.envie.json authorization",
+    "string contains parsing for JSON truth or authorization gates",
+    "configured or enabled MCP as functional proof",
+    "Hermes, Graphify or GitNexus as mandatory governors",
+    "Sol/high as routine broadcast worker"
+  ],
+  "mathematical_status_corrections": [
+    {
+      "claim": "faithful 2A5 cyclotomic extension in 10D",
+      "status": "PASS"
+    },
+    {
+      "claim": "same real 10D carrier",
+      "status": "IMPOSSIBLE",
+      "reason": "Q8 obstruction"
+    },
+    {
+      "claim": "real AB-stable 12D carrier",
+      "status": "PASS"
+    },
+    {
+      "claim": "realification 20D carrier",
+      "status": "PASS"
+    },
+    {
+      "claim": "C2^5 to RT30 PentaCode 5D",
+      "status": "PASS"
+    },
+    {
+      "claim": "named AA to RT30 5D map",
+      "status": "OPEN"
+    },
+    {
+      "claim": "RT30-5D intertwiner lab",
+      "status": "PASS"
+    },
+    {
+      "claim": "AdaptiveValve golden geometry",
+      "status": "PASS"
+    },
+    {
+      "claim": "W/K10 to 2A5 linkage",
+      "status": "OPEN_NARROW",
+      "residue": "stronger, canonical and correctly typed linkage; not existence of an intertwiner"
+    }
+  ],
+  "remaining_residues": [
+    "origin grants READ only and no SE87H/hermes-workspace fork exists; remote publication requires an explicitly authorized writable target",
+    "named AA to RT30 5D remains open",
+    "stronger canonical W/K10 to 2A5 linkage remains open"
+  ],
+  "provenance": {
+    "github_comment": "https://github.com/SE87H/Omnipulse-TechPool/pull/7#issuecomment-5233878551",
+    "github_comment_id": 5233878551,
+    "handoff": "/home/se7h/Documents/AVAEON_MINISFORUM_7EMPLE/OMNIPULSE/OMNIPULSE_CURRENT_FRONTIER_HANDOFF_2026-08-09.zip",
+    "handoff_sha256": "589ae84e47002ab1bee7f82d5987dcebf2520aabc9f411356d82bf97c9409ee1",
+    "source_branch": "origin/main",
+    "repair_branch": "repair/omnipulse-kairos-envie-v11-upstream",
+    "repair_worktree": "/home/se7h/hermes-workspace-kairos-envie-v11-upstream",
+    "frontier_preservation": "dirty feat/omnipulse-kairos-v10 worktree and sealed local V11 lineage left unchanged",
+    "live_envie_sha256": "aef8e17ad0a13cee02e3c1db82546bea6729e75ff03a268b7f2cd662c043e9ac",
+    "live_kairos_sha256": "e3404d6933ed9f68ad25aa6bdac126a081e55c020765bab9d8cd3fa75c25cbf3",
+    "live_backup": "/home/se7h/.local/share/avaeon/backups/kairos-envie-v11-live-20260811T0040",
+    "prior_local_seal": "ce02136f on repair/omnipulse-kairos-envie-v11",
+    "repair_head_role": "implementation commit attested by this artifact; the artifact seal commit necessarily has a distinct hash",
+    "remote_check": "GitHub authentication valid; origin viewerPermission=READ; no SE87H/hermes-workspace fork; clean repair branch is one implementation commit ahead of origin/main before this artifact seal; not pushed"
+  },
+  "status": {
+    "result": "PASS_LIVE_REMOTE_STOP",
+    "seals": [
+      "KAIROS_TYPED",
+      "ENVIE_OPERATION_BOUND",
+      "GOVERNANCE_REPAIRED",
+      "PROVEN_MATH_PRESERVED",
+      "PROTEIN_RETURN_PASS"
+    ],
+    "push": "BLOCKED_NO_WRITABLE_REMOTE",
+    "merge_to_main": "NOT_ATTEMPTED"
+  }
+}
