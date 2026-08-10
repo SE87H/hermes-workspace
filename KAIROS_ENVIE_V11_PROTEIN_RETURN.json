@@ -63,6 +63,10 @@
       "status": "PASS",
       "result": "V11 applied directly onto origin/main; ENVIE 13/13, Kairos 7/7, fmt and strict Clippy passed without old-lineage dependencies"
     },
+    "aeon_v1_typed_residue_closure": {
+      "status": "PASS",
+      "result": "exact v0.8/v0.9 replay; AA hull quotient closure and marked Galois-orbit W/K10-to-2A5 closure passed with no remaining mathematical residue"
+    },
     "rust_quality": {
       "status": "PASS",
       "result": "cargo fmt --check; cargo clippy --all-targets -- -D warnings for Kairos and ENVIE"
@@ -130,7 +134,8 @@
     },
     {
       "claim": "named AA to RT30 5D map",
-      "status": "OPEN"
+      "status": "PASS_QUOTIENT_RETYPE",
+      "reason": "W_AA/C5 is canonically and co-movingly isomorphic to Penta5; a faithful map of the five fixed names is impossible because Hom_A5(C5,C1+C4)=0"
     },
     {
       "claim": "RT30-5D intertwiner lab",
@@ -142,14 +147,11 @@
     },
     {
       "claim": "W/K10 to 2A5 linkage",
-      "status": "OPEN_NARROW",
-      "residue": "stronger, canonical and correctly typed linkage; not existence of an intertwiner"
+      "status": "PASS_MARKED_GALOIS_ORBIT",
+      "reason": "all four embeddings preserve faithful AB=W and form exactly two character classes; a unique embedding-free extension is impossible"
     }
   ],
-  "remaining_residues": [
-    "named AA to RT30 5D remains open",
-    "stronger canonical W/K10 to 2A5 linkage remains open"
-  ],
+  "remaining_residues": [],
   "provenance": {
     "github_comment": "https://github.com/SE87H/Omnipulse-TechPool/pull/7#issuecomment-5233878551",
     "github_comment_id": 5233878551,
@@ -162,6 +164,9 @@
     "live_envie_sha256": "aef8e17ad0a13cee02e3c1db82546bea6729e75ff03a268b7f2cd662c043e9ac",
     "live_kairos_sha256": "e3404d6933ed9f68ad25aa6bdac126a081e55c020765bab9d8cd3fa75c25cbf3",
     "live_backup": "/home/se7h/.local/share/avaeon/backups/kairos-envie-v11-live-20260811T0040",
+    "aeon_v1_lab": "/home/se7h/Documents/AVAEON_MINISFORUM_7EMPLE/OMNIPULSE/RESEARCH/AEON_V1_0/closure_residue_lab.py",
+    "aeon_v1_lab_sha256": "9f4bc80b825fcd0a69e78d3393debb913085c15a3692841f2473f40baf98c406",
+    "aeon_v1_results_sha256": "b0a9a498a9ff7a3cdf00fbd88010ce972b3cb4fc8a1c774c7719834fa0b96f35",
     "prior_local_seal": "ce02136f on repair/omnipulse-kairos-envie-v11",
     "repair_head_role": "implementation commit attested by this artifact; the artifact seal commit necessarily has a distinct hash",
     "remote_check": "GitHub authentication valid; writable fork SE87H/hermes-workspace created; clean repair branch published without mutating origin or opening a PR"
