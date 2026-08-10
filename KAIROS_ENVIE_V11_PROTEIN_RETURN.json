@@ -147,7 +147,6 @@
     }
   ],
   "remaining_residues": [
-    "origin grants READ only and no SE87H/hermes-workspace fork exists; remote publication requires an explicitly authorized writable target",
     "named AA to RT30 5D remains open",
     "stronger canonical W/K10 to 2A5 linkage remains open"
   ],
@@ -165,10 +164,10 @@
     "live_backup": "/home/se7h/.local/share/avaeon/backups/kairos-envie-v11-live-20260811T0040",
     "prior_local_seal": "ce02136f on repair/omnipulse-kairos-envie-v11",
     "repair_head_role": "implementation commit attested by this artifact; the artifact seal commit necessarily has a distinct hash",
-    "remote_check": "GitHub authentication valid; origin viewerPermission=READ; no SE87H/hermes-workspace fork; clean repair branch is one implementation commit ahead of origin/main before this artifact seal; not pushed"
+    "remote_check": "GitHub authentication valid; writable fork SE87H/hermes-workspace created; clean repair branch published without mutating origin or opening a PR"
   },
   "status": {
-    "result": "PASS_LIVE_REMOTE_STOP",
+    "result": "PASS_LIVE_PUBLISHED",
     "seals": [
       "KAIROS_TYPED",
       "ENVIE_OPERATION_BOUND",
@@ -176,7 +175,7 @@
       "PROVEN_MATH_PRESERVED",
       "PROTEIN_RETURN_PASS"
     ],
-    "push": "BLOCKED_NO_WRITABLE_REMOTE",
+    "push": "PUBLISHED_TO_SE87H_FORK",
     "merge_to_main": "NOT_ATTEMPTED"
   }
 }
