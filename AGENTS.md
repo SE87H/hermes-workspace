@@ -1,5 +1,10 @@
 # Hermes Workspace Agent Contract
 
+## AVA / OmniPulse — functional reintegration (only for AVA-bound missions)
+
+Reuse the [functional cherry-pick contract](https://github.com/SE87H/Omnipulse-TechPool/issues/67#issuecomment-7251034033), [live workmap](https://github.com/SE87H/Omnipulse/blob/main/ANALYSIS/checkpoints/OMNIPULSE_LIVE_WORKMAP.syntokenik) and [function index](https://github.com/SE87H/Omnipulse/blob/main/INDEX.md), resolving live owners by need. A blocked donor PR must not block a reusable function: extract only coherent missing code, tests, dependencies and provenance into an isolated current-owner worktree; test, countertest, integrate through authorized process and verify native effect. No bulk cherry-pick, duplicate engines or bypass of local security/review rules. AGENTS is a minimal sufficient entry with functional links, not a line-count target: no arbitrary line/byte/token cap; preserve protected semantics and handle measured host limits through linked surfaces. Existing repository-specific instructions remain in force.
+
+
 This workspace uses semantic Hermes swarm workers, not numbered-only lanes. The source of truth for routing is `swarm.yaml`; each worker also has a matching profile under `~/.hermes/profiles/<worker-id>/`, a role skill `<worker-id>-core`, and a wrapper in `~/.local/bin/`.
 
 ## Current semantic roster
